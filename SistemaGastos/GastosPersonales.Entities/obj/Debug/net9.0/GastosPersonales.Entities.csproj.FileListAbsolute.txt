@@ -1,0 +1,11 @@
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.Entities\bin\Debug\net9.0\GastosPersonales.Entities.deps.json
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.Entities\bin\Debug\net9.0\GastosPersonales.Entities.dll
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.Entities\bin\Debug\net9.0\GastosPersonales.Entities.pdb
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.Entities\obj\Debug\net9.0\GastosPersonales.Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.Entities\obj\Debug\net9.0\GastosPersonales.Entities.AssemblyInfoInputs.cache
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.Entities\obj\Debug\net9.0\GastosPersonales.Entities.AssemblyInfo.cs
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.Entities\obj\Debug\net9.0\GastosPersonales.Entities.csproj.CoreCompileInputs.cache
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.Entities\obj\Debug\net9.0\GastosPersonales.Entities.dll
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.Entities\obj\Debug\net9.0\refint\GastosPersonales.Entities.dll
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.Entities\obj\Debug\net9.0\GastosPersonales.Entities.pdb
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.Entities\obj\Debug\net9.0\ref\GastosPersonales.Entities.dll

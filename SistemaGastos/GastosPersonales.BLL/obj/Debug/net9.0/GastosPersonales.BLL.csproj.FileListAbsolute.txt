@@ -1,0 +1,17 @@
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.BLL\obj\Debug\net9.0\GastosPersonales.BLL.csproj.AssemblyReference.cache
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.BLL\obj\Debug\net9.0\GastosPersonales.BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.BLL\obj\Debug\net9.0\GastosPersonales.BLL.AssemblyInfoInputs.cache
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.BLL\obj\Debug\net9.0\GastosPersonales.BLL.AssemblyInfo.cs
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.BLL\obj\Debug\net9.0\GastosPersonales.BLL.csproj.CoreCompileInputs.cache
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.BLL\bin\Debug\net9.0\GastosPersonales.BLL.deps.json
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.BLL\bin\Debug\net9.0\GastosPersonales.BLL.dll
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.BLL\bin\Debug\net9.0\GastosPersonales.BLL.pdb
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.BLL\bin\Debug\net9.0\GastosPersonales.DAL.dll
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.BLL\bin\Debug\net9.0\GastosPersonales.Entities.dll
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.BLL\bin\Debug\net9.0\GastosPersonales.DAL.pdb
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.BLL\bin\Debug\net9.0\GastosPersonales.Entities.pdb
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.BLL\obj\Debug\net9.0\GastosPe.A9702E12.Up2Date
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.BLL\obj\Debug\net9.0\GastosPersonales.BLL.dll
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.BLL\obj\Debug\net9.0\refint\GastosPersonales.BLL.dll
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.BLL\obj\Debug\net9.0\GastosPersonales.BLL.pdb
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.BLL\obj\Debug\net9.0\ref\GastosPersonales.BLL.dll

@@ -1,0 +1,30 @@
+[
+  {
+    "Id": 1,
+    "CategoriaId": 1,
+    "Monto": 15000,
+    "Fecha": "2026-02-17T00:25:52.8545225-04:00",
+    "Descripcion": "Compre en el bravo"
+  },
+  {
+    "Id": 2,
+    "CategoriaId": 2,
+    "Monto": 10000,
+    "Fecha": "2026-02-17T00:26:10.5681304-04:00",
+    "Descripcion": "Compre una ps4"
+  },
+  {
+    "Id": 3,
+    "CategoriaId": 1,
+    "Monto": 4000,
+    "Fecha": "2026-02-17T00:26:44.4455171-04:00",
+    "Descripcion": "Compre de nuevo"
+  },
+  {
+    "Id": 4,
+    "CategoriaId": 1,
+    "Monto": 575555555,
+    "Fecha": "2026-02-17T00:27:04.5692743-04:00",
+    "Descripcion": "Compre de mas"
+  }
+]

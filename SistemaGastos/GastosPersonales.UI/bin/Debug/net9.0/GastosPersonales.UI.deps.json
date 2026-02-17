@@ -1,0 +1,73 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "GastosPersonales.UI/1.0.0": {
+        "dependencies": {
+          "GastosPersonales.BLL": "1.0.0",
+          "GastosPersonales.Entities": "1.0.0"
+        },
+        "runtime": {
+          "GastosPersonales.UI.dll": {}
+        }
+      },
+      "GastosPersonales.BLL/1.0.0": {
+        "dependencies": {
+          "GastosPersonales.DAL": "1.0.0",
+          "GastosPersonales.Entities": "1.0.0"
+        },
+        "runtime": {
+          "GastosPersonales.BLL.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "GastosPersonales.DAL/1.0.0": {
+        "dependencies": {
+          "GastosPersonales.Entities": "1.0.0"
+        },
+        "runtime": {
+          "GastosPersonales.DAL.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "GastosPersonales.Entities/1.0.0": {
+        "runtime": {
+          "GastosPersonales.Entities.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "GastosPersonales.UI/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "GastosPersonales.BLL/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "GastosPersonales.DAL/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "GastosPersonales.Entities/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

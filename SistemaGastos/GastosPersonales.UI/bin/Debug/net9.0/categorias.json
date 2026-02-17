@@ -1,0 +1,12 @@
+[
+  {
+    "Id": 1,
+    "Nombre": "Comida",
+    "PresupuestoMensual": 20000
+  },
+  {
+    "Id": 2,
+    "Nombre": "Electronicos",
+    "PresupuestoMensual": 10000
+  }
+]

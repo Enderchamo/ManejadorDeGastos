@@ -1,0 +1,16 @@
+{
+  "Periodo": "2/2026",
+  "TotalGeneral": 575584555,
+  "Detalle": [
+    {
+      "Categoria": "Comida",
+      "Total": 575574555,
+      "Porcentaje": 99.99826263579988
+    },
+    {
+      "Categoria": "Electronicos",
+      "Total": 10000,
+      "Porcentaje": 0.0017373642001217353
+    }
+  ]
+}

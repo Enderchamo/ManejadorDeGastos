@@ -1,0 +1,15 @@
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.DAL\bin\Debug\net9.0\GastosPersonales.DAL.deps.json
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.DAL\bin\Debug\net9.0\GastosPersonales.DAL.dll
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.DAL\bin\Debug\net9.0\GastosPersonales.DAL.pdb
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.DAL\bin\Debug\net9.0\GastosPersonales.Entities.dll
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.DAL\bin\Debug\net9.0\GastosPersonales.Entities.pdb
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.DAL\obj\Debug\net9.0\GastosPersonales.DAL.csproj.AssemblyReference.cache
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.DAL\obj\Debug\net9.0\GastosPersonales.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.DAL\obj\Debug\net9.0\GastosPersonales.DAL.AssemblyInfoInputs.cache
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.DAL\obj\Debug\net9.0\GastosPersonales.DAL.AssemblyInfo.cs
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.DAL\obj\Debug\net9.0\GastosPersonales.DAL.csproj.CoreCompileInputs.cache
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.DAL\obj\Debug\net9.0\GastosPe.15E56BB5.Up2Date
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.DAL\obj\Debug\net9.0\GastosPersonales.DAL.dll
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.DAL\obj\Debug\net9.0\refint\GastosPersonales.DAL.dll
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.DAL\obj\Debug\net9.0\GastosPersonales.DAL.pdb
+C:\Users\Vicma\Documents\GestorGastos\SistemaGastos\GastosPersonales.DAL\obj\Debug\net9.0\ref\GastosPersonales.DAL.dll
